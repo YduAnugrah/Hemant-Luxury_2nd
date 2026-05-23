@@ -1,0 +1,32 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "015njALcIyd4W7jNPYrJh"
+uri = "file://artifacts/hemant/public/hero-bg.png"
+type = "image"
+title = "Luxury dark gold abstract background"
+
+[[generated]]
+id = "LzCbpC6htH_yePJX4MtR9"
+uri = "file://artifacts/hemant/public/about-img.png"
+type = "image"
+title = "High-end office interior"
+
+[[generated]]
+id = "EngyZc1XyezrMQ1adFV2o"
+uri = "file://artifacts/hemant/public/project-1.png"
+type = "image"
+title = "Luxury architecture project"
+
+[[generated]]
+id = "cVIjjaQD1uLDw0DnG0lgN"
+uri = "file://artifacts/hemant/public/project-2.png"
+type = "image"
+title = "Premium interior design"
+
+[[generated]]
+id = "4qNYdWWkws12vZjgKUGW-"
+uri = "file://artifacts/hemant/public/project-3.png"
+type = "image"
+title = "Luxury product detail"
